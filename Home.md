@@ -47,16 +47,16 @@ myfitnesspal API / CalorieKing API ??
 #### Views, View Controllers, and other Classes
 * Views
   firstPage 
-    - current date
-    - total calories today
-    - total water today
+- current date
+- total calories today
+- total water today
 
  secondPage
-    - search bar for food
-    - text field for amount of food
-    - table showing information of food
-    - amount of water dranken
-    - add button
+- search bar for food
+- text field for amount of food
+- table showing information of food
+- amount of water dranken
+- add button
 
 #### Data models
 
