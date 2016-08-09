@@ -38,14 +38,12 @@ Users will be able to see their total caloric intake for the day.
 ### Technical
 
 #### Screens
-firstPage
-secondPage
+firstPage / secondPage
 
 #### External services
 myfitnesspal API / CalorieKing API ??
 
 #### Views, View Controllers, and other Classes
-* Views
   firstPage 
 - current date
 - total calories today
@@ -69,22 +67,27 @@ myfitnesspal API / CalorieKing API ??
 
 #### Monday
 complete sketches of screens and planning 
+\
 start UI
 
 #### Tuesday
 complete UI 
+\
 receive API access
 
 #### Wednesday
 finish first page logic
+\
 start second page
 
 #### Thursday
 finish second page logic 
+\
 implement API 
 
 #### Friday
 make sure everything is working (bugs)
+\
 polish up MVP
 
 #### Week 2 
