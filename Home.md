@@ -24,7 +24,7 @@ Welcome to the NutritionTracker wiki!
 To build an app that allows users to easily keep track of their daily caloric and water intake.
 
 #### Audience
-Anyone who is concerned with their diet / weight / health / daily nutritional levels being met.
+Anyone who is concerned with following their diet / weight / health / nutritional levels.
 
 #### Experience
 Users will be able to search for a food before or after eating it and see the nutritional value of that item. 
